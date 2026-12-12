@@ -1,0 +1,10 @@
+{
+  "name":"quota-paws",
+  "private":true,
+  "version":"0.1.1",
+  "license":"GPL-3.0-only",
+  "type":"module",
+  "scripts":{"dev":"vite","build":"vite build","tauri":"tauri"},
+  "dependencies":{"@tauri-apps/api":"^2","vue":"^3.5"},
+  "devDependencies":{"@tauri-apps/cli":"^2","@vitejs/plugin-vue":"^6","vite":"^7"}
+}

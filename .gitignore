@@ -1,0 +1,21 @@
+.DS_Store
+node_modules/
+dist/
+target/
+gen/
+__pycache__/
+
+/额度猫.app/
+
+# 桌面版仓库不包含本地调试脚本、其他端预览、笔记或登录文件
+/read_quota.py
+/quota-preview.html
+/项目调研/
+/项目规格/
+/项目资料/
+.env
+.env.*
+*.key
+*.pem
+auth.json
+*.log
